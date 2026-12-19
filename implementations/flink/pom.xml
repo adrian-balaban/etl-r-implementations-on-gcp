@@ -32,12 +32,12 @@
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 
     <!-- Core stack — versions verified to exist together on Maven Central. -->
-    <flink.version>2.2.1</flink.version>
+    <flink.version>2.3.1</flink.version>
     <flink-connector-kafka.version>5.1.0-2.3</flink-connector-kafka.version>
     <flink-connector-jdbc.version>4.1.0-2.2</flink-connector-jdbc.version>
     <postgresql.version>42.7.15</postgresql.version>
 
-    <jackson.version>2.23.0</jackson.version>
+    <jackson.version>2.23.1</jackson.version>
     <snakeyaml.version>2.7</snakeyaml.version>
     <kafka-clients.version>3.8.1</kafka-clients.version>
     <commons-compress.version>1.28.0</commons-compress.version>
@@ -187,7 +187,7 @@
         <plugin>
           <groupId>org.apache.maven.plugins</groupId>
           <artifactId>maven-surefire-plugin</artifactId>
-          <version>3.6.1</version>
+          <version>3.7.0</version>
           <configuration>
             <!--
               Surefire's own default include glob is **/*Test.java (etc.) — it does NOT
@@ -211,7 +211,7 @@
         <plugin>
           <groupId>org.apache.maven.plugins</groupId>
           <artifactId>maven-jar-plugin</artifactId>
-          <version>3.4.1</version>
+          <version>3.5.1</version>
         </plugin>
         <plugin>
           <groupId>org.apache.maven.plugins</groupId>
